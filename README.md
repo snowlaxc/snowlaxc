@@ -37,7 +37,7 @@ I'm not tied to any one tool. I pick the best one for the problem.
 <table>
   <tr><td><b>AI</b></td><td>Claude Code, Codex, Gemini, Grok (Cursor), Stable Diffusion, ComfyUI</td></tr>
   <tr><td><b>Data</b></td><td>Python, SQL, Apache Airflow, Apache Hadoop, Apache Kafka, Apache Iceberg, Trino</td></tr>
-  <tr><td><b>Infrastructure</b></td><td>Linux, Kubernetes, cloud, and on-premises, from installing servers to running services</td></tr>
+  <tr><td><b>Infrastructure</b></td><td>Linux, Kubernetes, cloud, and on-premises, from building the computer and installing the OS to running services</td></tr>
 </table>
 
 ### AI usage
