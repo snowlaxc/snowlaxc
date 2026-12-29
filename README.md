@@ -2,7 +2,9 @@
 
 # Ethan Cheon
 
-**Data Engineer · MLOps**
+**Product Engineer**
+
+Building products for AI transformation (AX), hands-on from idea to launch
 
 [![GitHub followers](https://img.shields.io/github/followers/snowlaxc?logo=github&style=for-the-badge&color=1F6FEB&labelColor=0B1D33)](https://github.com/snowlaxc)
 [![GitHub User's stars](https://img.shields.io/github/stars/snowlaxc?style=for-the-badge&logo=github&color=1F6FEB&labelColor=0B1D33)](https://github.com/snowlaxc)
@@ -14,32 +16,64 @@
 
 ### 👋 About Me
 
-I care more about making data usable than simply collecting it.
-I design and operate scalable, reliable data platforms.
-I keep growing with a focus on data engineering and MLOps.
+I build products for AI transformation (AX), turning ideas into something people can use in their everyday work.
+I stay hands-on from planning and design to development and deployment.
+AI is how I think deeper and move faster. The direction, the decisions, and the quality are mine to own.
+My background in data engineering, MLOps, and infrastructure helps me build products that stay reliable in production.
 
 ---
 
-### 🛠️ Tech Stack
+### 🚀 Product
+
+**[Setmo](https://setmo.link)**: a shared setlist record for bands and music teams.
+
+I'm taking it from the first idea to launch, using AI throughout:
+
+- **Plan**: define the problem, then shape it into requirements, feature specs, and a roadmap
+- **Design**: compare directions, then refine the design system and every screen
+- **Build**: work through the implementation with AI, testing and refining until it meets my bar
+- **Ship**: release through dev, staging, and production, then keep improving from real use
+
+[![Visit Setmo](https://img.shields.io/badge/Visit-setmo.link-1F6FEB?style=for-the-badge&labelColor=0B1D33)](https://setmo.link)
+
+---
+
+### 🛠️ What I Work With
+
+I'm not tied to any one tool. I pick the best one for the problem.
+
+**Building with AI**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-0B1D33?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-0B1D33?style=for-the-badge)
+
+**Data**
 
 ![Python](https://img.shields.io/badge/Python-0B1D33?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-0B1D33?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-0B1D33?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Apache Hadoop](https://img.shields.io/badge/Apache_Hadoop-0B1D33?style=for-the-badge&logo=apachehadoop&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-0B1D33?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Apache Iceberg](https://img.shields.io/badge/Apache_Iceberg-0B1D33?style=for-the-badge&logo=apacheiceberg&logoColor=white)
 ![Trino](https://img.shields.io/badge/Trino-0B1D33?style=for-the-badge&logo=trino&logoColor=white)
+
+**Infrastructure**
+
+![Linux](https://img.shields.io/badge/Linux-0B1D33?style=for-the-badge&logo=linux&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0B1D33?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-0B1D33?style=for-the-badge&logo=argo&logoColor=white)
+![Cloud](https://img.shields.io/badge/Cloud-0B1D33?style=for-the-badge)
+![On-Premises](https://img.shields.io/badge/On--Premises-0B1D33?style=for-the-badge)
+
+From installing Linux servers to running services in the cloud and on-premises.
 
 ---
 
 ### 🔭 Currently Exploring
 
-- Distributed systems
-- Data platform architecture
-- Lakehouse
-- MLOps
-- AI agents
-- Open source
+- AI-native product development
+- Working with AI agents
+- Product discovery and UX
+- Turning user feedback and data into product decisions
 
 ---
 
