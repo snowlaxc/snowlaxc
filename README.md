@@ -40,6 +40,17 @@ I'm not tied to any one tool. I pick the best one for the problem.
   <tr><td><b>Infrastructure</b></td><td>Linux, Kubernetes, cloud, and on-premises, from installing servers to running services</td></tr>
 </table>
 
+### AI usage
+
+<a href="https://tokscale.ai/u/snowlaxc">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://tokscale.ai/api/embed/snowlaxc/svg?sort=cost&amp;compact=1&amp;theme=dark">
+  <source media="(max-width: 600px)" srcset="https://tokscale.ai/api/embed/snowlaxc/svg?sort=cost&amp;compact=1&amp;theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://tokscale.ai/api/embed/snowlaxc/svg?sort=cost&amp;theme=dark">
+  <img src="https://tokscale.ai/api/embed/snowlaxc/svg?sort=cost&amp;theme=light" width="100%" alt="My AI coding usage on Tokscale: tokens, cost, and rank">
+</picture>
+</a>
+
 ### Currently exploring
 
 - AI-native product development
@@ -53,4 +64,4 @@ I'm not tied to any one tool. I pick the best one for the problem.
 
 ### Get in touch
 
-[Email](mailto:snowlaxc@gmail.com) · [Blog](https://velog.io/@snowlaxc) · [AI usage](https://tokscale.ai/u/snowlaxc)
+[Email](mailto:snowlaxc@gmail.com) · [Blog](https://velog.io/@snowlaxc)
