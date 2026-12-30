@@ -30,6 +30,8 @@ My background in data engineering, MLOps, and infrastructure helps me build prod
 - **Build**: work through the implementation with AI, testing and refining until it meets my bar
 - **Ship**: release through dev, staging, and production, then keep improving from real use
 
+See how I planned, designed, and built it in the [Setmo portfolio](https://github.com/snowlaxc/setmo-public) (PDF, in Korean).
+
 ### What I work with
 
 I'm not tied to any one tool. I pick the best one for the problem.
