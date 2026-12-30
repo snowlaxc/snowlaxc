@@ -23,7 +23,7 @@ My background in data engineering, MLOps, and infrastructure helps me build prod
 </picture>
 </a>
 
-[Setmo](https://setmo.link) is a shared setlist record for bands and music teams. I'm taking it from the first idea to launch, using AI throughout.
+[Setmo](https://setmo.link) is a shared setlist record for bands and music teams. I took it from the first idea to launch in 38 days, using AI throughout.
 
 - **Plan**: define the problem, then shape it into requirements, feature specs, and a roadmap
 - **Design**: compare directions, then refine the design system and every screen
